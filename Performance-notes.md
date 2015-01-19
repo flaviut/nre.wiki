@@ -1,3 +1,3 @@
 - ~~Replacement with a format message doesn't have great performance:~~
   - ~~if only 2/20 matches are used, there are 18 useless allocations~~
-- re.nim's find takes 7.74s, nre's find takes 22.35s, mostly gc time.
+- re.nim's find takes 7.74s, nre's find takes 22.35s, mostly gc time allocating the match cache.
