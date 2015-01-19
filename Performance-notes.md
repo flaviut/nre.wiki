@@ -9,23 +9,15 @@
                |          
                |--12.02%-- pcre_exec
                |          matchimpl_138296
-               |          testInit
-               |          NimMain
                |          
                |--11.98%-- collectctbody_72219
                |          newseq_135877
                |          match_135928
-               |          testInit
-               |          NimMain
                |          
                |--5.23%-- newseq_138339
                |          matchimpl_138296
-               |          testInit
-               |          NimMain
                |          
                |--4.95%-- matchimpl_138296
-               |          testInit
-               |          NimMain
                |          
                |--4.93%-- nimGCvisit
                |          |          
@@ -33,19 +25,13 @@
                |          |          collectctbody_72219
                |          |          newseq_135877
                |          |          match_135928
-               |          |          testInit
-               |          |          NimMain
                |          |          
                |          |--18.19%-- TMP93
                |          |          collectctbody_72219
                |          |          newseq_135877
                |          |          match_135928
-               |          |          testInit
-               |          |          NimMain
                |          |          
                |           --16.28%-- collectctbody_72219
                |                     newseq_135877
                |                     match_135928
-               |                     testInit
-               |                     NimMain
 ```
