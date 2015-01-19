@@ -1,2 +1,2 @@
-- Replacement with a format message doesn't have great performance:
-  - if only 2/20 matches are used, there are 18 useless allocations
+- ~~Replacement with a format message doesn't have great performance:~~
+  - ~~if only 2/20 matches are used, there are 18 useless allocations~~
